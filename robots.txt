@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /submit-consultation.php
+Disallow: /landing.php
+Disallow: /INSTALL_ALIGO.txt
+Disallow: /README_
+Disallow: /seo-keywords.html
+Disallow: /landing.html
+Sitemap: https://opensave.kr/sitemap.xml
